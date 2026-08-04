@@ -42,7 +42,7 @@ header{position:sticky;top:0;z-index:40;border-bottom:1px solid var(--border);ba
 nav{position:relative;display:flex;align-items:center;justify-content:center;max-width:72rem;margin:0 auto;padding:.75rem 1.5rem;gap:1rem}
 .brand{display:flex;align-items:center;gap:.75rem}
 .brand img{height:2.75rem;width:2.75rem;object-fit:contain}
-.brand span{display:none;font-family:"Cormorant Garamond",serif;font-size:1.125rem;letter-spacing:.18em;text-transform:uppercase}
+.brand span{display:none !important;font-family:"Cormorant Garamond",serif;font-size:1.125rem;letter-spacing:.18em;text-transform:uppercase}
 .navlinks{display:none;gap:2rem;font-size:.9rem}
 .navlinks a:hover{color:var(--accent)}
 .hamburger{display:flex;flex-direction:column;justify-content:center;gap:5px;width:2rem;height:2rem;background:none;border:0;cursor:pointer;padding:0}
@@ -53,7 +53,7 @@ nav{position:relative;display:flex;align-items:center;justify-content:center;max
 .mobile-menu{display:none;flex-direction:column;gap:0;border-top:1px solid var(--border);background:var(--background)}
 .mobile-menu.is-open{display:flex}
 .mobile-menu a{padding:1rem 1.5rem;border-bottom:1px solid var(--border);font-size:.9rem}
-.header-followbtn{display:none}
+.header-followbtn{display:none !important}
 .nav-actions{position:absolute;right:1.5rem;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:1rem}
 .btn{display:inline-block;border-radius:999px;padding:.75rem 1.75rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;transition:.2s}
 .btn-sm{padding:.5rem 1.25rem}
@@ -130,12 +130,12 @@ footer p+p{margin-top:.25rem}
 .lightbox-close{position:absolute;top:1.5rem;right:1.5rem;width:2.5rem;height:2.5rem;border-radius:999px;border:1px solid rgba(250,245,235,.4);background:transparent;color:var(--cream);font-size:1.25rem;cursor:pointer}
 
 @media(min-width:480px){
-  .brand span{display:block}
+  .brand span{display:block !important}
 }
 @media(min-width:768px){
   .navlinks{display:flex}
   .hamburger,.mobile-menu{display:none}
-  .header-followbtn{display:inline-block}
+  .header-followbtn{display:inline-block !important}
   nav{justify-content:space-between}
   .nav-actions{position:static;transform:none}
   .stats-grid{grid-template-columns:repeat(4,1fr);padding:2.5rem 1.5rem;gap:2rem 1rem}
