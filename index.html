@@ -42,7 +42,7 @@ header{position:sticky;top:0;z-index:40;border-bottom:1px solid var(--border);ba
 nav{display:flex;align-items:center;justify-content:space-between;max-width:72rem;margin:0 auto;padding:.75rem 1.5rem;gap:1rem}
 .brand{display:flex;align-items:center;gap:.75rem}
 .brand img{height:2.75rem;width:2.75rem;object-fit:contain}
-.brand span{font-family:"Cormorant Garamond",serif;font-size:1.125rem;letter-spacing:.18em;text-transform:uppercase}
+.brand span{display:none;font-family:"Cormorant Garamond",serif;font-size:1.125rem;letter-spacing:.18em;text-transform:uppercase}
 .navlinks{display:none;gap:2rem;font-size:.9rem}
 .navlinks a:hover{color:var(--accent)}
 .hamburger{display:flex;flex-direction:column;justify-content:center;gap:5px;width:2rem;height:2rem;background:none;border:0;cursor:pointer;padding:0}
@@ -53,6 +53,7 @@ nav{display:flex;align-items:center;justify-content:space-between;max-width:72re
 .mobile-menu{display:none;flex-direction:column;gap:0;border-top:1px solid var(--border);background:var(--background)}
 .mobile-menu.is-open{display:flex}
 .mobile-menu a{padding:1rem 1.5rem;border-bottom:1px solid var(--border);font-size:.9rem}
+.header-directions{display:none}
 .btn{display:inline-block;border-radius:999px;padding:.75rem 1.75rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;transition:.2s}
 .btn-sm{padding:.5rem 1.25rem}
 .btn-primary{background:var(--primary);color:var(--primary-foreground)}
@@ -126,9 +127,13 @@ footer p{font-size:.875rem;color:var(--muted-foreground)}
 .lightbox img{max-width:100%;max-height:85vh;border-radius:2px}
 .lightbox-close{position:absolute;top:1.5rem;right:1.5rem;width:2.5rem;height:2.5rem;border-radius:999px;border:1px solid rgba(250,245,235,.4);background:transparent;color:var(--cream);font-size:1.25rem;cursor:pointer}
 
+@media(min-width:480px){
+  .brand span{display:block}
+}
 @media(min-width:768px){
   .navlinks{display:flex}
   .hamburger,.mobile-menu{display:none}
+  .header-directions{display:inline-block}
   .stats-grid{grid-template-columns:repeat(4,1fr)}
   .split-grid,.menu-grid,.visit-grid{grid-template-columns:1fr 1fr}
   .order-1{order:1} .order-2{order:2}
@@ -143,7 +148,7 @@ footer p{font-size:.875rem;color:var(--muted-foreground)}
     <div class="navlinks"><a href="#menu">Menu</a><a href="#visit">Visit</a><a href="#hours">Hours</a></div>
     <div style="display:flex;align-items:center;gap:1rem">
       <!-- CLIENT: Google Maps directions link -->
-      <a class="btn btn-sm btn-primary" href="https://maps.google.com/?q=45+Adelaide+Tambo+Dr,+Durban+North" target="_blank" rel="noreferrer">Directions</a>
+      <a class="btn btn-sm btn-primary header-directions" href="https://maps.google.com/?q=45+Adelaide+Tambo+Dr,+Durban+North" target="_blank" rel="noreferrer">Directions</a>
       <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
@@ -151,6 +156,7 @@ footer p{font-size:.875rem;color:var(--muted-foreground)}
     <a href="#menu">Menu</a>
     <a href="#visit">Visit</a>
     <a href="#hours">Hours</a>
+    <a href="https://maps.google.com/?q=45+Adelaide+Tambo+Dr,+Durban+North" target="_blank" rel="noreferrer">Directions</a>
   </div>
 </header>
 <main>
