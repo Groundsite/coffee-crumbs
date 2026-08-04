@@ -39,7 +39,7 @@ a{color:inherit;text-decoration:none}
 .muted{color:var(--muted-foreground)}
 
 header{position:sticky;top:0;z-index:40;border-bottom:1px solid var(--border);background:rgba(250,245,235,0.85);backdrop-filter:blur(8px)}
-nav{display:flex;align-items:center;justify-content:space-between;max-width:72rem;margin:0 auto;padding:.75rem 1.5rem;gap:1rem}
+nav{position:relative;display:flex;align-items:center;justify-content:center;max-width:72rem;margin:0 auto;padding:.75rem 1.5rem;gap:1rem}
 .brand{display:flex;align-items:center;gap:.75rem}
 .brand img{height:2.75rem;width:2.75rem;object-fit:contain}
 .brand span{display:none;font-family:"Cormorant Garamond",serif;font-size:1.125rem;letter-spacing:.18em;text-transform:uppercase}
@@ -54,6 +54,7 @@ nav{display:flex;align-items:center;justify-content:space-between;max-width:72re
 .mobile-menu.is-open{display:flex}
 .mobile-menu a{padding:1rem 1.5rem;border-bottom:1px solid var(--border);font-size:.9rem}
 .header-directions{display:none}
+.nav-actions{position:absolute;right:1.5rem;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:1rem}
 .btn{display:inline-block;border-radius:999px;padding:.75rem 1.75rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;transition:.2s}
 .btn-sm{padding:.5rem 1.25rem}
 .btn-primary{background:var(--primary);color:var(--primary-foreground)}
@@ -66,7 +67,7 @@ nav{display:flex;align-items:center;justify-content:space-between;max-width:72re
 
 .hero{position:relative}
 .hero>img{height:78vh;min-height:520px;width:100%;object-fit:cover}
-.hero-veil{position:absolute;inset:0;background:rgba(54,28,18,0.55)}
+.hero-veil{position:absolute;inset:0;background:rgba(54,28,18,0.70)}
 .hero-body{position:absolute;inset:0;display:flex;align-items:center}
 .hero h1{margin-top:1.25rem;max-width:36rem;font-size:clamp(2.5rem,7vw,4.5rem);color:var(--cream);text-shadow:0 2px 12px rgba(0,0,0,.45)}
 .hero h1 em{color:var(--caramel);font-style:normal}
@@ -76,8 +77,8 @@ nav{display:flex;align-items:center;justify-content:space-between;max-width:72re
 .hero-cta span{font-size:.9rem;color:rgba(250,245,235,0.75)}
 
 .stats{border-bottom:1px solid var(--border);background:rgba(237,232,214,0.6)}
-.stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem 1rem;padding:2.5rem 1.5rem;text-align:center;max-width:72rem;margin:0 auto}
-.stat{margin-top:.5rem;font-family:"Cormorant Garamond",serif;font-size:1.5rem}
+.stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem .5rem;padding:1.25rem 1.5rem;text-align:center;max-width:72rem;margin:0 auto}
+.stat{margin-top:.15rem;font-family:"Cormorant Garamond",serif;font-size:1.05rem}
 
 section.split{padding:6rem 0}
 .split-grid{display:grid;gap:3.5rem;align-items:center}
@@ -106,9 +107,10 @@ section.split{padding:6rem 0}
 .hours-card li:last-child{border:0}
 .day{text-transform:uppercase;letter-spacing:.05em;color:rgba(250,245,235,0.7)}
 
-footer{padding:3rem 0;text-align:center}
-footer img{height:4rem;width:4rem;object-fit:contain;margin:0 auto 1rem}
-footer p{font-size:.875rem;color:var(--muted-foreground)}
+footer{padding:1.5rem 0;text-align:center}
+footer img{height:2.5rem;width:2.5rem;object-fit:contain;margin:0 auto .5rem}
+footer p{font-size:.8rem;color:var(--muted-foreground)}
+footer p+p{margin-top:.25rem}
 
 /* Gallery: scrollable carousel + click-to-expand lightbox */
 #gallery{padding:6rem 0}
@@ -134,7 +136,12 @@ footer p{font-size:.875rem;color:var(--muted-foreground)}
   .navlinks{display:flex}
   .hamburger,.mobile-menu{display:none}
   .header-directions{display:inline-block}
-  .stats-grid{grid-template-columns:repeat(4,1fr)}
+  nav{justify-content:space-between}
+  .nav-actions{position:static;transform:none}
+  .stats-grid{grid-template-columns:repeat(4,1fr);padding:2.5rem 1.5rem;gap:2rem 1rem}
+  .stat{font-size:1.5rem}
+  footer{padding:3rem 0}
+  footer img{height:4rem;width:4rem;margin:0 auto 1rem}
   .split-grid,.menu-grid,.visit-grid{grid-template-columns:1fr 1fr}
   .order-1{order:1} .order-2{order:2}
 }
@@ -146,7 +153,7 @@ footer p{font-size:.875rem;color:var(--muted-foreground)}
     <!-- CLIENT: Business name / logo -->
     <a class="brand" href="#top"><img src="images/logo.png" alt="Coffee &amp; Crumbs logo" /><span>Coffee &amp; Crumbs</span></a>
     <div class="navlinks"><a href="#menu">Menu</a><a href="#visit">Visit</a><a href="#hours">Hours</a></div>
-    <div style="display:flex;align-items:center;gap:1rem">
+    <div class="nav-actions">
       <!-- CLIENT: Google Maps directions link -->
       <a class="btn btn-sm btn-primary header-directions" href="https://maps.google.com/?q=45+Adelaide+Tambo+Dr,+Durban+North" target="_blank" rel="noreferrer">Directions</a>
       <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -165,7 +172,7 @@ footer p{font-size:.875rem;color:var(--muted-foreground)}
     <img src="images/storefront-exterior.jpg" alt="Coffee &amp; Crumbs storefront and outdoor deck at dusk, Adelaide Tambo Drive" width="2109" height="1406" />
     <div class="hero-veil"></div>
     <div class="hero-body"><div class="wrap" style="width:100%">
-      <p class="eyebrow">Durban North &middot; Halaal</p>
+      <p class="eyebrow">Coffee &amp; Crumbs</p>
       <h1>Great coffee, good food, <em>warm hearts.</em></h1>
       <p class="lead">We open the doors at 6am on Adelaide Tambo Drive — first flat white poured before the traffic starts, waffles still warm at closing.</p>
       <div class="hero-cta"><a class="btn btn-caramel" href="#menu">See the menu</a><span>4,4 stars &middot; 15+ Google reviews</span></div>
