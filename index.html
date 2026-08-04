@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Coffee &amp; Crumbs | Halaal Coffee Shop, Durban North</title>
+<meta name="description" content="Coffee &amp; Crumbs, 45 Adelaide Tambo Drive, Durban North. Speciality coffee, signature foldovers, Belgian waffles and fresh baked goods from 6am daily." />
+<meta property="og:title" content="Coffee &amp; Crumbs | Halaal Coffee Shop, Durban North" />
+<meta property="og:description" content="Early mornings, good coffee and warm crumbs on Adelaide Tambo Drive. Open from 6am, halaal, 4.4 stars on Google." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Karla:wght@300;400;500;600&display=swap" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Coffee & Crumbs","address":{"@type":"PostalAddress","streetAddress":"45 Adelaide Tambo Dr","addressLocality":"Durban North","addressRegion":"KwaZulu-Natal","postalCode":"4001","addressCountry":"ZA"},"servesCuisine":"Coffee, Sandwiches, Baked Goods","priceRange":"R100-200","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.4","reviewCount":"15"},"openingHours":["Mo-Th 06:00-17:00","Fr-Sa 06:00-22:00","Su 06:00-16:00"],"sameAs":["https://www.instagram.com/coffee.and.crumbsss"]}
+</script>
+<style>
+:root{
+  --background:#faf5eb;--foreground:#472717;
+  --primary:#63341e;--primary-foreground:#fbf6ec;
+  --secondary:#ede8d6;--muted-foreground:#7a6455;
+  --accent:#7a8e6b;--border:#dfd6c5;
+  --cream:#faf5eb;--espresso:#361c12;--caramel:#d39655;
+  --shadow-soft:0 18px 50px -24px rgba(71,39,23,0.45);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--background);color:var(--foreground);font-family:"Karla",system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;letter-spacing:.02em;line-height:1.1}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1.5rem}
+.eyebrow{font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--muted-foreground)}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--border),transparent)}
+.muted{color:var(--muted-foreground)}
+
+header{position:sticky;top:0;z-index:40;border-bottom:1px solid var(--border);background:rgba(250,245,235,0.85);backdrop-filter:blur(8px)}
+nav{display:flex;align-items:center;justify-content:space-between;max-width:72rem;margin:0 auto;padding:.75rem 1.5rem;gap:1rem}
+.brand{display:flex;align-items:center;gap:.75rem}
+.brand img{height:2.75rem;width:2.75rem;object-fit:contain}
+.brand span{font-family:"Cormorant Garamond",serif;font-size:1.125rem;letter-spacing:.18em;text-transform:uppercase}
+.navlinks{display:none;gap:2rem;font-size:.9rem}
+.navlinks a:hover{color:var(--accent)}
+.hamburger{display:flex;flex-direction:column;justify-content:center;gap:5px;width:2rem;height:2rem;background:none;border:0;cursor:pointer;padding:0}
+.hamburger span{display:block;height:2px;width:100%;background:var(--foreground);transition:.2s}
+.hamburger.is-open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.is-open span:nth-child(2){opacity:0}
+.hamburger.is-open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{display:none;flex-direction:column;gap:0;border-top:1px solid var(--border);background:var(--background)}
+.mobile-menu.is-open{display:flex}
+.mobile-menu a{padding:1rem 1.5rem;border-bottom:1px solid var(--border);font-size:.9rem}
+.btn{display:inline-block;border-radius:999px;padding:.75rem 1.75rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;transition:.2s}
+.btn-sm{padding:.5rem 1.25rem}
+.btn-primary{background:var(--primary);color:var(--primary-foreground)}
+.btn-primary:hover{opacity:.9}
+.btn-caramel{background:var(--caramel);color:var(--espresso)}
+.btn-caramel:hover{transform:translateY(-2px)}
+.btn-outline{border:1px solid var(--primary)}
+.btn-outline:hover{background:var(--primary);color:var(--primary-foreground)}
+.btn-ghost{border:1px solid rgba(250,245,235,0.4)}
+
+.hero{position:relative}
+.hero>img{height:78vh;min-height:520px;width:100%;object-fit:cover}
+.hero-veil{position:absolute;inset:0;background:rgba(54,28,18,0.55)}
+.hero-body{position:absolute;inset:0;display:flex;align-items:center}
+.hero h1{margin-top:1.25rem;max-width:36rem;font-size:clamp(2.5rem,7vw,4.5rem);color:var(--cream)}
+.hero h1 em{color:var(--caramel);font-style:normal}
+.hero p.lead{margin-top:1.5rem;max-width:32rem;color:rgba(250,245,235,0.85)}
+.hero .eyebrow{color:rgba(250,245,235,0.8)}
+.hero-cta{margin-top:2.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:1rem}
+.hero-cta span{font-size:.9rem;color:rgba(250,245,235,0.75)}
+
+.stats{border-bottom:1px solid var(--border);background:rgba(237,232,214,0.6)}
+.stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem 1rem;padding:2.5rem 1.5rem;text-align:center;max-width:72rem;margin:0 auto}
+.stat{margin-top:.5rem;font-family:"Cormorant Garamond",serif;font-size:1.5rem}
+
+section.split{padding:6rem 0}
+.split-grid{display:grid;gap:3.5rem;align-items:center}
+.split-grid img{border-radius:2px;box-shadow:var(--shadow-soft);width:100%}
+.split h2{margin-top:1rem;font-size:clamp(2rem,4.5vw,3rem)}
+.split p{margin-top:1.5rem;color:var(--muted-foreground)}
+
+#menu{background:rgba(237,232,214,0.5);padding:6rem 0}
+#menu h2{margin-top:1rem;font-size:clamp(2rem,4.5vw,3rem)}
+.menu-grid{display:grid;gap:3rem 4rem;margin-top:3.5rem}
+.menu-group h3{font-size:1.5rem;color:var(--accent)}
+.menu-group .rule{margin:.75rem 0 1.25rem}
+.menu-group ul{list-style:none;display:grid;gap:1.25rem}
+.menu-group li{display:flex;align-items:baseline;justify-content:space-between;gap:1.5rem}
+.item-name{display:block;font-size:.95rem;letter-spacing:.05em;text-transform:uppercase}
+.item-note{font-size:.875rem;color:var(--muted-foreground)}
+.price{font-family:"Cormorant Garamond",serif;font-size:1.25rem}
+
+#visit{background:var(--espresso);color:var(--cream);padding:6rem 0}
+#visit .eyebrow{color:rgba(250,245,235,0.6)}
+#visit h2{margin-top:1rem;font-size:clamp(2rem,4.5vw,3rem)}
+.visit-grid{display:grid;gap:3.5rem}
+.hours-card{border:1px solid rgba(250,245,235,0.15);border-radius:2px;padding:2rem}
+.hours-card ul{list-style:none;margin-top:1.5rem;display:grid;gap:.75rem;font-size:.9rem}
+.hours-card li{display:flex;justify-content:space-between;border-bottom:1px solid rgba(250,245,235,0.1);padding-bottom:.75rem}
+.hours-card li:last-child{border:0}
+.day{text-transform:uppercase;letter-spacing:.05em;color:rgba(250,245,235,0.7)}
+
+footer{padding:3rem 0;text-align:center}
+footer img{height:4rem;width:4rem;object-fit:contain;margin:0 auto 1rem}
+footer p{font-size:.875rem;color:var(--muted-foreground)}
+
+@media(min-width:768px){
+  .navlinks{display:flex}
+  .hamburger,.mobile-menu{display:none}
+  .stats-grid{grid-template-columns:repeat(4,1fr)}
+  .split-grid,.menu-grid,.visit-grid{grid-template-columns:1fr 1fr}
+  .order-1{order:1} .order-2{order:2}
+}
+</style>
+</head>
+<body id="top">
+<header>
+  <nav>
+    <!-- CLIENT: Business name / logo -->
+    <a class="brand" href="#top"><img src="images/logo.png" alt="Coffee &amp; Crumbs logo" /><span>Coffee &amp; Crumbs</span></a>
+    <div class="navlinks"><a href="#menu">Menu</a><a href="#visit">Visit</a><a href="#hours">Hours</a></div>
+    <div style="display:flex;align-items:center;gap:1rem">
+      <!-- CLIENT: Google Maps directions link -->
+      <a class="btn btn-sm btn-primary" href="https://maps.google.com/?q=45+Adelaide+Tambo+Dr,+Durban+North" target="_blank" rel="noreferrer">Directions</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#menu">Menu</a>
+    <a href="#visit">Visit</a>
+    <a href="#hours">Hours</a>
+  </div>
+</header>
+<main>
+  <!-- CLIENT: Hero headline, subtext and photo -->
+  <section class="hero">
+    <img src="images/hero-deck.jpg" alt="Coffee &amp; Crumbs outdoor deck with woven pendant lights and wooden tables" width="1600" height="1104" />
+    <div class="hero-veil"></div>
+    <div class="hero-body"><div class="wrap" style="width:100%">
+      <p class="eyebrow">Durban North &middot; Halaal</p>
+      <h1>Great coffee, good food, <em>warm hearts.</em></h1>
+      <p class="lead">We open the doors at 6am on Adelaide Tambo Drive — first flat white poured before the traffic starts, waffles still warm at closing.</p>
+      <div class="hero-cta"><a class="btn btn-caramel" href="#menu">See the menu</a><span>4,4 stars &middot; 15+ Google reviews</span></div>
+    </div></div>
+  </section>
+
+  <!-- CLIENT: Quick stats strip -->
+  <section class="stats"><div class="stats-grid"><div><p class="eyebrow">Open from</p><p class="stat">6 am daily</p></div><div><p class="eyebrow">Per person</p><p class="stat">R100 – R200</p></div><div><p class="eyebrow">Kitchen</p><p class="stat">Fully halaal</p></div><div><p class="eyebrow">Find us</p><p class="stat">Adelaide Tambo Dr</p></div></div></section>
+
+  <section class="split"><div class="wrap"><div class="split-grid">
+    <img src="images/cappuccino-foldover.jpg" alt="Cappuccino with latte art beside a chicken foldover on a green plate" loading="lazy" />
+    <div>
+      <p class="eyebrow">The everyday order</p>
+      <h2>Foldovers pressed fresh, and coffee worth the early start.</h2>
+      <p>Our signature foldovers come off the press all day — crispy chicken with a creamy sauce, steak with our savoury house sauce, or falafel with hummus and greens. All of it paired with beans we pull for cappuccinos, cortados and slow Vietnamese drip.</p>
+      <div class="rule" style="margin:2rem 0"></div>
+      <p>Sweeter side of the counter: muffins, croissants, brownies, mini cakes, individual baked cheesecakes and Belgian waffles.</p>
+    </div>
+  </div></div></section>
+
+  <!-- CLIENT: Featured menu items and prices — search item names to update -->
+  <section id="menu"><div class="wrap">
+    <div style="text-align:center"><p class="eyebrow">On the board</p><h2>A taste of the menu</h2></div>
+    <div class="menu-grid"><div class="menu-group"><h3>Signature Foldovers</h3><div class="rule"></div><ul><li><span><span class="item-name">Crispy or Grilled Chicken</span><span class="item-note">Fresh greens &amp; a creamy sauce</span></span><span class="price">R79</span></li><li><span><span class="item-name">Steak Foldover</span><span class="item-note">Fresh greens &amp; savoury house sauce</span></span><span class="price">R99</span></li><li><span><span class="item-name">Falafel Foldover</span><span class="item-note">Fresh greens &amp; hummus</span></span><span class="price">R79</span></li></ul></div><div class="menu-group"><h3>Sandwiches &amp; Classics</h3><div class="rule"></div><ul><li><span><span class="item-name">Saucy Chicken</span><span class="item-note">Tender chicken, creamy sauce</span></span><span class="price">R59</span></li><li><span><span class="item-name">Steak Melt</span><span class="item-note">Juicy steak strips with cheese</span></span><span class="price">R89</span></li><li><span><span class="item-name">Chicken Strips &amp; Chips</span><span class="item-note">Seasoned fries &amp; a dipping sauce</span></span><span class="price">R69</span></li></ul></div><div class="menu-group"><h3>Hot Drinks</h3><div class="rule"></div><ul><li><span><span class="item-name">Cappuccino</span><span class="item-note">Regular pour</span></span><span class="price">R36</span></li><li><span><span class="item-name">Flat White</span><span class="item-note">House espresso blend</span></span><span class="price">R42</span></li><li><span><span class="item-name">Vietnamese</span><span class="item-note">Condensed milk, slow drip</span></span><span class="price">R53</span></li></ul></div><div class="menu-group"><h3>Cold &amp; Sweet</h3><div class="rule"></div><ul><li><span><span class="item-name">Crushed Ice Coffee</span><span class="item-note">Regular / large</span></span><span class="price">R55</span></li><li><span><span class="item-name">Matcha OG</span><span class="item-note">Iced, ceremonial grade</span></span><span class="price">R70</span></li><li><span><span class="item-name">Milkshakes</span><span class="item-note">Vanilla, chocolate, strawberry, lime</span></span><span class="price">R50</span></li></ul></div></div>
+    <!-- CLIENT: "View Full Menu" opens the photographed menu board (images/menu-board.jpg) — replace with a new photo whenever the board changes -->
+    <div style="margin-top:3.5rem;text-align:center;display:flex;flex-wrap:wrap;gap:1rem;justify-content:center">
+      <a class="btn btn-outline" href="images/menu-board.jpg" target="_blank" rel="noreferrer">View full menu</a>
+      <a class="btn btn-outline" href="https://maps.google.com/?q=45+Adelaide+Tambo+Dr,+Durban+North" target="_blank" rel="noreferrer">Get directions</a>
+    </div>
+  </div></section>
+
+  <section class="split"><div class="wrap"><div class="split-grid">
+    <div class="order-1">
+      <p class="eyebrow">Late on Fridays</p>
+      <h2>Waffles, milkshakes and daiquiris until 10pm.</h2>
+      <p>Friday and Saturday the deck stays lit. Crushed ice coffee, matcha strawberry, cordials over crushed ice and virgin daiquiris in strawberry, mango or mojito — served under the pergola with the lamps on.</p>
+    </div>
+    <img class="order-2" src="images/belgian-waffle.jpg" alt="Belgian waffle stack with caramel and a strawberry milkshake" loading="lazy" />
+  </div></div></section>
+
+  <!-- CLIENT: Address, hours, and Instagram handle -->
+  <section id="visit"><div class="wrap"><div class="visit-grid">
+    <div>
+      <p class="eyebrow">Visit</p>
+      <h2>45 Adelaide Tambo Drive</h2>
+      <p style="margin-top:1rem;color:rgba(250,245,235,0.75)">Durban North, Durban, 4001</p>
+      <div style="margin-top:2rem;display:flex;flex-wrap:wrap;gap:1rem">
+        <a class="btn btn-caramel" href="https://maps.google.com/?q=45+Adelaide+Tambo+Dr,+Durban+North" target="_blank" rel="noreferrer">Get directions</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/coffee.and.crumbsss" target="_blank" rel="noreferrer">@coffee.and.crumbsss</a>
+      </div>
+      <p style="margin-top:2.5rem;max-width:24rem;font-size:.875rem;color:rgba(250,245,235,0.6)">Busiest at 6am — the early crowd knows. Quieter through mid-morning if you are bringing a laptop.</p>
+    </div>
+    <div id="hours" class="hours-card">
+      <p class="eyebrow">Opening hours</p>
+      <ul><li><span class="day">Monday</span><span>6 am – 5 pm</span></li><li><span class="day">Tuesday</span><span>6 am – 5 pm</span></li><li><span class="day">Wednesday</span><span>6 am – 5 pm</span></li><li><span class="day">Thursday</span><span>6 am – 5 pm</span></li><li><span class="day">Friday</span><span>6 am – 10 pm</span></li><li><span class="day">Saturday</span><span>6 am – 10 pm</span></li><li><span class="day">Sunday</span><span>6 am – 4 pm</span></li></ul>
+      <p style="margin-top:1.5rem;font-size:.75rem;color:rgba(250,245,235,0.5)">Public holiday hours may differ — check Instagram for the day's update.</p>
+    </div>
+  </div></div></section>
+</main>
+<footer><div class="wrap">
+  <img src="images/logo.png" alt="" />
+  <p>Coffee &amp; Crumbs &middot; 45 Adelaide Tambo Dr, Durban North &middot; Halaal</p>
+  <p style="margin-top:0.75rem;font-size:0.75rem">Site by <a href="https://groundsite.github.io/skyline-coffee/#" style="text-decoration:underline">Groundsite</a></p>
+</div></footer>
+
+<script>
+  // Mobile hamburger menu toggle
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.toggle('is-open');
+    hamburger.classList.toggle('is-open', isOpen);
+    hamburger.setAttribute('aria-expanded', isOpen);
+  });
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.remove('is-open');
+      hamburger.classList.remove('is-open');
+      hamburger.setAttribute('aria-expanded', 'false');
+    });
+  });
+</script>
+</body>
+</html>
