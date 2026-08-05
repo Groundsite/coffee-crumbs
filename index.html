@@ -109,6 +109,7 @@ section.split{padding:3rem 0}
 .hours-card li:last-child{border:0}
 .day{text-transform:uppercase;letter-spacing:.05em;color:rgba(250,245,235,0.7)}
 .visit-logo{display:flex;justify-content:center;margin-top:1.5rem}
+.visit-logo-desktop{display:none}
 
 footer{padding:2rem 0;text-align:center}
 footer p{font-size:.8rem;color:var(--muted-foreground)}
@@ -145,6 +146,8 @@ footer p+p{margin-top:.25rem}
   section.split{padding:6rem 0}
   .split-grid{gap:3.5rem}
   .visit-logo{justify-content:flex-start}
+  .visit-logo-mobile{display:none}
+  .visit-logo-desktop{display:block;margin-top:2rem}
   .stats-grid{grid-template-columns:repeat(4,1fr);padding:2.5rem 1.5rem;gap:2rem 1rem}
   .stat{font-size:1.5rem}
   footer{padding:3rem 0}
@@ -256,6 +259,8 @@ footer p+p{margin-top:.25rem}
         <a class="btn btn-ghost" href="https://www.instagram.com/coffee.and.crumbsss" target="_blank" rel="noreferrer">@coffee.and.crumbsss</a>
       </div>
       <p style="margin-top:2.5rem;max-width:24rem;font-size:.875rem;color:rgba(250,245,235,0.6)">Busiest at 6am — the early crowd knows. Quieter through mid-morning if you are bringing a laptop.</p>
+      <!-- CLIENT: Desktop-only logo — sits right under the text column so it isn't stranded below the taller hours card -->
+      <div class="visit-logo-desktop"><img src="images/logo.png" alt="Coffee &amp; Crumbs logo" style="height:6rem;width:6rem;object-fit:contain;opacity:.9" /></div>
     </div>
     <div id="hours" class="hours-card">
       <p class="eyebrow">Opening hours</p>
@@ -264,7 +269,7 @@ footer p+p{margin-top:.25rem}
     </div>
   </div>
   <!-- CLIENT: Logo above the footer — centred on mobile, left-aligned on desktop -->
-  <div class="visit-logo"><img src="images/logo.png" alt="Coffee &amp; Crumbs logo" style="height:6rem;width:6rem;object-fit:contain;opacity:.9" /></div>
+  <div class="visit-logo visit-logo-mobile"><img src="images/logo.png" alt="Coffee &amp; Crumbs logo" style="height:6rem;width:6rem;object-fit:contain;opacity:.9" /></div>
   </div></section>
 </main>
 <footer><div class="wrap">
