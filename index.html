@@ -35,6 +35,8 @@ img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:72rem;margin:0 auto;padding:0 1.5rem}
 .eyebrow{font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--muted-foreground)}
+.eyebrow-mobile-only{display:block;margin-bottom:1rem}
+.eyebrow-desktop-only{display:none}
 .rule{height:1px;background:linear-gradient(90deg,transparent,var(--border),transparent)}
 .muted{color:var(--muted-foreground)}
 
@@ -54,7 +56,7 @@ nav{position:relative;display:flex;align-items:center;justify-content:center;max
 .mobile-menu.is-open{display:flex}
 .mobile-menu a{padding:1rem 1.5rem;border-bottom:1px solid var(--border);font-size:.9rem}
 .header-followbtn{display:none !important}
-.nav-actions{position:absolute;right:1.5rem;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:1rem}
+.nav-actions{position:absolute;left:1.5rem;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:1rem}
 .btn{display:inline-block;border-radius:999px;padding:.75rem 1.75rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;transition:.2s}
 .btn-sm{padding:.5rem 1.25rem}
 .btn-primary{background:var(--primary);color:var(--primary-foreground)}
@@ -137,6 +139,8 @@ footer p+p{margin-top:.25rem}
   .header-followbtn{display:inline-block !important}
   nav{justify-content:space-between}
   .nav-actions{position:static;transform:none}
+  .eyebrow-mobile-only{display:none}
+  .eyebrow-desktop-only{display:block}
   .stats-grid{grid-template-columns:repeat(4,1fr);padding:2.5rem 1.5rem;gap:2rem 1rem}
   .stat{font-size:1.5rem}
   footer{padding:3rem 0}
@@ -150,7 +154,7 @@ footer p+p{margin-top:.25rem}
   <nav>
     <!-- CLIENT: Business name / logo -->
     <a class="brand" href="#top"><img src="images/logo.png" alt="Coffee &amp; Crumbs logo" /><span>Coffee &amp; Crumbs</span></a>
-    <div class="navlinks"><a href="#menu">Menu</a><a href="#visit">Visit</a><a href="#hours">Hours</a></div>
+    <div class="navlinks"><a href="#menu">Menu</a><a href="#visit">Visit</a><a href="#gallery">Gallery</a></div>
     <div class="nav-actions">
       <!-- CLIENT: Desktop-only nav button — links to Instagram. Hidden on mobile (removed in favour of a centred logo + hamburger). -->
       <a class="btn btn-sm btn-primary header-followbtn" href="https://www.instagram.com/coffee.and.crumbsss" target="_blank" rel="noreferrer">Follow Us</a>
@@ -160,7 +164,7 @@ footer p+p{margin-top:.25rem}
   <div class="mobile-menu" id="mobileMenu">
     <a href="#menu">Menu</a>
     <a href="#visit">Visit</a>
-    <a href="#hours">Hours</a>
+    <a href="#gallery">Gallery</a>
     <a href="https://maps.google.com/?q=45+Adelaide+Tambo+Dr,+Durban+North" target="_blank" rel="noreferrer">Directions</a>
     <a href="https://www.instagram.com/coffee.and.crumbsss" target="_blank" rel="noreferrer">Follow Us</a>
   </div>
@@ -182,9 +186,10 @@ footer p+p{margin-top:.25rem}
   <section class="stats"><div class="stats-grid"><div><p class="eyebrow">Open from</p><p class="stat">6 am daily</p></div><div><p class="eyebrow">Google rating</p><p class="stat">4.4★ · 15+ reviews</p></div><div><p class="eyebrow">Kitchen</p><p class="stat">Fully halaal</p></div><div><p class="eyebrow">Find us</p><p class="stat">Adelaide Tambo Dr</p></div></div></section>
 
   <section class="split"><div class="wrap"><div class="split-grid">
+    <p class="eyebrow eyebrow-mobile-only">The everyday order</p>
     <img src="images/crispy-chicken-foldover.jpg" alt="Crispy Chicken Foldover with an iced latte and strawberry matcha at Coffee &amp; Crumbs" loading="lazy" />
     <div>
-      <p class="eyebrow">The everyday order</p>
+      <p class="eyebrow eyebrow-desktop-only">The everyday order</p>
       <h2>Foldovers, fresh off the press.</h2>
       <p>Crispy or grilled chicken, steak, or falafel — pressed to order with fresh greens and a sauce that does the work. Have it with a cappuccino, a cortado, or the slow Vietnamese drip if you've got the time to sit with it.</p>
       <div class="rule" style="margin:2rem 0"></div>
