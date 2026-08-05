@@ -82,8 +82,8 @@ nav{position:relative;display:flex;align-items:center;justify-content:center;max
 .stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem .5rem;padding:1.25rem 1.5rem;text-align:center;max-width:72rem;margin:0 auto}
 .stat{margin-top:.15rem;font-family:"Cormorant Garamond",serif;font-size:1.05rem}
 
-section.split{padding:6rem 0}
-.split-grid{display:grid;gap:3.5rem;align-items:center}
+section.split{padding:3rem 0}
+.split-grid{display:grid;gap:1.75rem;align-items:center}
 .split-grid img{border-radius:2px;box-shadow:var(--shadow-soft);width:100%}
 .split h2{margin-top:1rem;font-size:clamp(2rem,4.5vw,3rem)}
 .split p{margin-top:1.5rem;color:var(--muted-foreground)}
@@ -108,6 +108,7 @@ section.split{padding:6rem 0}
 .hours-card li{display:flex;justify-content:space-between;border-bottom:1px solid rgba(250,245,235,0.1);padding-bottom:.75rem}
 .hours-card li:last-child{border:0}
 .day{text-transform:uppercase;letter-spacing:.05em;color:rgba(250,245,235,0.7)}
+.visit-logo{display:flex;justify-content:center;margin-top:1.5rem}
 
 footer{padding:2rem 0;text-align:center}
 footer p{font-size:.8rem;color:var(--muted-foreground)}
@@ -141,6 +142,9 @@ footer p+p{margin-top:.25rem}
   .nav-actions{position:static;transform:none}
   .eyebrow-mobile-only{display:none}
   .eyebrow-desktop-only{display:block}
+  section.split{padding:6rem 0}
+  .split-grid{gap:3.5rem}
+  .visit-logo{justify-content:flex-start}
   .stats-grid{grid-template-columns:repeat(4,1fr);padding:2.5rem 1.5rem;gap:2rem 1rem}
   .stat{font-size:1.5rem}
   footer{padding:3rem 0}
@@ -259,8 +263,8 @@ footer p+p{margin-top:.25rem}
       <p style="margin-top:1.5rem;font-size:.75rem;color:rgba(250,245,235,0.5)">Public holiday hours may differ — check Instagram for the day's update.</p>
     </div>
   </div>
-  <!-- CLIENT: Logo shown centred at the bottom of the Visit section, right above the footer -->
-  <div style="display:flex;justify-content:center;margin-top:1.5rem"><img src="images/logo.png" alt="Coffee &amp; Crumbs logo" style="height:6rem;width:6rem;object-fit:contain;opacity:.9" /></div>
+  <!-- CLIENT: Logo above the footer — centred on mobile, left-aligned on desktop -->
+  <div class="visit-logo"><img src="images/logo.png" alt="Coffee &amp; Crumbs logo" style="height:6rem;width:6rem;object-fit:contain;opacity:.9" /></div>
   </div></section>
 </main>
 <footer><div class="wrap">
